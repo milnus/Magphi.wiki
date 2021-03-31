@@ -31,10 +31,15 @@ primer_2_break.fasta
 ### dependencies
 
 python3 (tested with 3.8.8 and 3.6.13)
+
 bedtools (tested with 2.29.2 and 2.30.0)
+
 biopython (tested with 1.78)
+
 pybedtools (tested with 0.8.2)
+
 samtools (>v1.9)
+
 blast+ (tested with 2.9.0)
 
 Other than Python3 itself, the dependencies can be checked using the check_dependencies.py script by calling
@@ -113,17 +118,17 @@ primer_pairing.tsv # File containing three columns. Firstly, the common name for
 
 
 ### Evidence levels for master_primer_evidence.csv:
-0.No primers hit
-1.One primer hit
-2.Multiple primer hits - W. no solution – no overlaps
-3.Multiple primers hits – W. no solution – multiple overlaps
-4.Multiple contig end reached by primers
-5.Multiple primer hits – W. resolution to narrow to two
-6.Two primers hit on separate contigs
-7.Only two primers hit, on same contig – not merged
-8.Two primers merged
-9.Two primers merged w. annotations between
-There should also be an ability to handle draft genomes
+0. No primers hit
+1. One primer hit
+2. Multiple primer hits - W. no solution – no overlaps
+3. Multiple primers hits – W. no solution – multiple overlaps
+4. Multiple contig end reached by primers
+5. Multiple primer hits – W. resolution to narrow to two
+6. Two primers hit on separate contigs
+7. Only two primers hit, on same contig – not merged
+8. Two primers merged
+9. Two primers merged w. annotations between
+
 
 
 ### possible follow up steps
