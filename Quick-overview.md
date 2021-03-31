@@ -3,7 +3,7 @@
 
 ### when to use
 
-if you have moderately large (100+) sequences such as genes that you know flank a particular region of your genome
+if you have moderately large (100bp+) sequences such as genes that you know flank a particular region of your genome
 such as phage attachment sites and wish to extract the region in one or more genomes. Particularly useful if there is
 some level of acceptable variation in the site that will allow a hit with blast but not a direct pattern match.
 
