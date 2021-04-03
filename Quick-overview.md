@@ -1,4 +1,4 @@
-## primer_site_extraction_software wiki
+## Magphi wiki
 
 
 ### when to use
@@ -13,14 +13,14 @@ may not be ideal due to the inability for BLAST to deal with short sequences. co
 
 ### how it works
 
-based loosely on the principle of tools like seqkit but for larger and less specific priming regions phupa works by 
+based loosely on the principle of tools like seqkit but for larger and less specific priming regions Magphi works by 
 first using blast to identify the locations of the primer pairs within your genome. It then uses bedtools to try and
 merge the hits based on a set distance provided by the user (default 50 kb). If it is able to merge the hits it will
 extract the resulting sequence file to a folder named after the primer pair. It also generates summary tables so you 
 can quickly tell if your pairs are hitting exactly once each, the size of the extracted sequence and if contig breaks
 are preventing extraction.
 
-In the event of a contig break phupa will attempt to extract up to the maximum distance provided by the user from each
+In the event of a contig break Magphi will attempt to extract up to the maximum distance provided by the user from each
 primer until it hits a contig break. If successful and only hitting one break it will output a file with the primer name
 and break. These files can be useful but should always be inspected to determine if the correct hit has been obtained.
 primer_1_break.fasta
