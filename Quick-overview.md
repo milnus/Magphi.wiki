@@ -61,7 +61,7 @@ python3 primer_site_extraction_software-main/main.py -h
 usage: main.py [-h] -g .fa/.gff [.fa/.gff ...] -p multi_fasta_file [-ip]
                [-md int] [-o path/to/output] [-c]
 
-Welcome to Phupha! This program will extract sequences and possible
+Welcome to Magphi! This program will extract sequences and possible
 annotations within a set of insertion sequences or primers given as input.
 
 optional arguments:
