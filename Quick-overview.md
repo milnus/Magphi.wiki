@@ -1,7 +1,7 @@
 ## Magphi wiki
 
 
-### when to use
+### When to use
 
 if you have moderately large (100bp+) sequences such as genes that you know flank a particular region of your genome
 such as phage attachment sites and wish to extract the region in one or more genomes. Particularly useful if there is
@@ -11,7 +11,7 @@ If you have small (<100 bp) motifs with confidence as to the number of ambiguiti
 may not be ideal due to the inability for BLAST to deal with short sequences. consider trying seqkit instead.
 
 
-### how it works
+### How it works
 
 based loosely on the principle of tools like seqkit but for larger and less specific priming regions Magphi works by 
 first using blast to identify the locations of the primer pairs within your genome. It then uses bedtools to try and
@@ -28,7 +28,7 @@ primer_2_break.fasta
 
 
 
-### dependencies
+### Dependencies
 
 python3 (tested with 3.8.8 and 3.6.13)
 
@@ -48,14 +48,14 @@ python3 check_dependencies.py
 ```
 
 
-### check running
+### Check running
 
 ```
 python3 primer_site_extraction_software-main/main.py -h
 ```
 
 
-### commands
+### Commands
 
 ```
 usage: main.py [-h] -g .fa/.gff [.fa/.gff ...] -p multi_fasta_file [-ip]
@@ -87,9 +87,9 @@ optional arguments:
   ```
 
 
-### input files
+### Input files
 
-multi_fasta_file, must contain paired 'primer' sequences which are two sequences in the multi_fasta with the same fasta header naming scheme (closest match if not exact)
+multi_fasta_file, must contain paired 'primer' sequences which are two sequences in the multi_fasta with the same FASTA header naming scheme (closest match if not exact)
 examples
 ```
 >phageA_1
@@ -104,17 +104,24 @@ ATGAAACAAATGTTTCTTTCATCGGCAATT.....
 The matching of primers can be found in the output file: primer_pairing.tsv
 
 
-### ouput files
+### Output files
 
-Folders containing extracted fasta (and gff if gff input) sequence files for each primer pair supplied
+Folders containing extracted FASTA (and GFF if GFF input) sequence files for each primer pair supplied
 summary files of all results
-```
-inter_primer_distance.csv # Output matrix describing the number of hits of a primer set for each genome
-annotation_num_matrix.csv # Output matrix describing the number of annotations found in a region
-master_primer_evidence.csv # Output matrix describing the evidence behind a primer hit. (For more see section below)
-contig_hit_matrix.csv # Contains the number of primers from a pair that has hit each of the genomes. (columns are primer pairs and rows are genomes)
-primer_pairing.tsv # File containing three columns. Firstly, the common name for a primer pair. Then the name of each primer in the pair.
-```
+
+* inter_primer_distance.csv  -  Output matrix describing the number of hits of a primer set for each genome
+* annotation_num_matrix.csv  -  Output matrix describing the number of annotations found in a region
+* master_primer_evidence.csv  -  Output matrix describing the evidence behind a primer hit. (For more see section below)
+* contig_hit_matrix.csv  -  Contains the number of primers from a pair that has hit each of the genomes. (columns are primer pairs and rows are * genomes)
+* primer_pairing.tsv  -  File containing three columns. Firstly, the common name for a primer pair. Then the name of each primer in the pair.
+
+#### When to expect an output
+Depending on the evidence level for a hit different outputs can be expected.
+* For an evidence level of 4 or below, and 7 no FASTA or GFF files will be outputted, as the program cannot determine what is potentially between or outside of primers
+* For an evidence level of 5 and 6 FASTA files are guaranteed as a minimum output. GFF files can occur if input genomes are GFF and annotations can be found in the region extracted.  
+Most often outputs will be split into two, one for each primer. So a maximum of four output files can come from a hit with an evidence level of 6, two FASTA files and two GFF files
+* An evidence level of 8 gives one output file, a FASTA file. This is due to the two primers merging into a single region and no annotations being found in this region
+* An evidence level of 9 gives two output files, a FASTA and a GFF file. This is due to the two primers merging into one region and that region containing annotations.
 
 
 ### Evidence levels for master_primer_evidence.csv:
