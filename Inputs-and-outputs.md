@@ -36,7 +36,7 @@ TGCAGTTCCCCATGGGGTGTAGGTGTAACG.....
 `-md` is used to indicate the distance allowed between the individual seed sequences in a pair or the seed sequence and the end of a contig. It is good to have a rough idea of the maximum distance expected, as a too large maximum distance often result in poor extraction of the intended region, due to seed seqeunces' abitity to reach both ends of a contig in draft genomes.  
 When working with draft genomes, decreasing the maximum distance to improve evidence levels should be done with caution, as this is can extract regions other than the intended. It is therfor better to stay cautious and use a max distance not too small nor too large.
 
-## Include primers
+## Include seeds
 ```-ip``` can be used to include the seqeunce to which seed sequences aligned. This is usefull for some types of analysis, as it allows the researcher to have a common reference point across extractions. 
 
 ## Output altering flags
@@ -46,21 +46,21 @@ Mapghi will by default only output fasta and Gff files for complete stretches of
 
 # Outputs
 
-## ```Primer_pairing.tsv```  
+## ```Seed_pairing.tsv```  
 Gives the common name identified for a seed seqeunce pair and the two seed seqeunces found beloning to the pair. Can be used to check if Magphi identified seed seqeunce pairs as intended by the user.
 
 ## ```contig_hit_matrix.csv```
-Indicates the number of locations a pair of seed seqeunces were identifed to map in a given genome by BLAST. Can be used to evaluate primer specificity.
+Indicates the number of locations a pair of seed seqeunces were identifed to map in a given genome by BLAST. Can be used to evaluate seed specificity.
 
-## ```inter_primer_distance.csv ```
+## ```inter_seed_distance.csv ```
 Distance between merged seed seqeunces in a pair. Additional columns will be added for each seed seqeunce that is found to be next to the end of a contig. 
-This output Can be used to evaluate insertions of genetic material between seed seqeuences. It can further be used to determine if primers have changed position in the genome, especially in complete genomes with a large maximum distance allowed.
+This output Can be used to evaluate insertions of genetic material between seed seqeuences. It can further be used to determine if seed have changed position in the genome, especially in complete genomes with a large maximum distance allowed.
 
 ## ```annotation_num_matrix.csv```
 The number of annotated features extracted from a GFF file, if any can be found between merged seed seqeunces. This can be used to evaluate changes in gene/genetic feature content. ```nan``` will be inserted if there is no region found for a GFF file.
 
 ## Evidence levels
-```master_primer_evidence.csv``` - Overview of how each seed seqeunce pair was found to map, merge, and extract for a specific genome. This is easily the most usefull output for evaluating seed seqeunce quality, and large scale impression of output quality.
+```master_seed_evidence.csv``` - Overview of how each seed seqeunce pair was found to map, merge, and extract for a specific genome. This is easily the most usefull output for evaluating seed seqeunce quality, and large scale impression of output quality.
 
 0. One or no seed seqeunce hit the genome
 1. Multiple seed seqeunces hit with no overlap

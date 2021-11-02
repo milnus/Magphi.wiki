@@ -46,14 +46,14 @@ Only a single file format (either Fasta or GFF) is allowed in a single run. File
 ## Results
 For each seed seqeunce pair given as input a subfolder in the output folder will be created. In a seed seqeunce subfolder extracted genetic seqeunces and annotations can be found.
 
-Additional outputs are tables summarising findings from the Magphi run. Besides ```Primer_pairing.tsv``` the output tables all contain the name of genomes given as the first column. The subsequent column headers are the seed sequences identified for the run.
+Additional outputs are tables summarising findings from the Magphi run. Besides ```seed_pairing.tsv``` the output tables all contain the name of genomes given as the first column. The subsequent column headers are the seed sequences identified for the run.
 
 ### Summary tables
-* ```Primer_pairing.tsv``` - Gives the common name identified for a seed seqeunce pair and the two seed seqeunces found in the pair. Can be used to check if Magphi identified seed seqeunce pairs as intended by the user.
-* ```contig_hit_matrix.csv``` - Indicates the number of locations a pair of seed seqeunces were identifed to map in a given genome by BLAST. Can be used to evaluate primer specificity.
-* ```inter_primer_distance.csv ``` - Genomic distance in basepairs between merged seed seqeunces in a pair. Additional columns will be added for each seed seqeunce that is found to be next to a seqeunce break. - Can be used to evaluate insertions of genetic material between seed seqeuences or varying distance between genomic features.
+* ```seed_pairing.tsv``` - Gives the common name identified for a seed seqeunce pair and the two seed seqeunces found in the pair. Can be used to check if Magphi identified seed seqeunce pairs as intended by the user.
+* ```contig_hit_matrix.csv``` - Indicates the number of locations a pair of seed seqeunces were identifed to map in a given genome by BLAST. Can be used to evaluate seed specificity.
+* ```inter_seed_distance.csv ``` - Genomic distance in basepairs between merged seed seqeunces in a pair. Additional columns will be added for each seed seqeunce that is found to be next to a seqeunce break. - Can be used to evaluate insertions of genetic material between seed seqeuences or varying distance between genomic features.
 * ```annotation_num_matrix.csv``` - The number of annotated features extracted from a GFF file, if any can be found between merged seed seqeunces. This can be used to evaluate changes in gene/genetic feature content between seed seqeunces. This is usefull for searching insertion sites of mobile genetic elements.
-* ```master_primer_evidence.csv``` - Overview of how each seed seqeunce pair was found to map, merge, and extract features for a specific genome. This is easily the most usefull output for evaluating seed seqeunce quality, and large scale impression of output quality.
+* ```master_seed_evidence.csv``` - Overview of how each seed seqeunce pair was found to map, merge, and extract features for a specific genome. This is easily the most usefull output for evaluating seed seqeunce quality, and large scale impression of output quality.
 
 ### Outputs to expect
 The standard outputs listed above are to be expected for all Mapghi runs. 

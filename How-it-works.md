@@ -20,7 +20,7 @@ Seed sequences next to a contig break are named like the following:
 ## Merging seed sequences into pairs
 Names of seed seqeunces are used to merege these into pairs. This process is done iteratively by searching for the longest common name between seed sequnces not already found to pair. If a unique mate to a given seed seqeunce can not be identified in the remaning set of seed sequence names, then it is returned to the remining set of seed seqeunce names and the next is searched for. This process can be done up to 1000 times before the process of combining seed seequnces is stopped.
 
-The best best way of naming primers is to choose a name and then appending ```_1``` and ```_2``` for each of the two seed sequences. This should result in a pool of unique seed seqeunces that should not collide and cause problems during the pairing process. It is however a good idea to quickly check the ```primer_pairing.tsv``` following runs with multiple primers not used previously.
+The best best way of naming seeds is to choose a name and then appending ```_1``` and ```_2``` for each of the two seed sequences. This should result in a pool of unique seed seqeunces that should not collide and cause problems during the pairing process. It is however a good idea to quickly check the ```seed_pairing.tsv``` following runs with multiple seeds not used previously.
 
 ### How input genomes are recognised
 # TODO!
