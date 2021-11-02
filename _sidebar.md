@@ -24,7 +24,6 @@
 <a href="(https://github.com/milnus/Magphi/wiki/Quick-start#installation))">- Installation</a>
 
 </details>
-
 <!-- Set up the Input and Outputs fold tab ---->  
  <details>
 <summary>
