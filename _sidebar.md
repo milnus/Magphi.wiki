@@ -28,12 +28,15 @@
     * [inter_seed_distance.csv](https://github.com/milnus/Magphi/wiki/Inputs-and-outputs#inter_seed_distancecsv-)
     * [Annotations_num_matrix.csv](https://github.com/milnus/Magphi/wiki/Inputs-and-outputs#annotation_num_matrixcsv)
     * [Evidence levels](https://github.com/milnus/Magphi/wiki/Inputs-and-outputs#evidence-levels)
+    * [Exit statuses](https://github.com/milnus/Magphi/wiki/Inputs-and-outputs#exit-statuses)
 
 <!--- Set up How it works --->
 * [**How it works**](https://github.com/milnus/Magphi/wiki/How-it-works)  
   * [Handling contig breaks](https://github.com/milnus/Magphi/wiki/How-it-works#handling-contig-breaks)
   * [Merging seed seqeunces into pairs](https://github.com/milnus/Magphi/wiki/How-it-works#merging-seed-sequences-into-pairs)
   * [How input genomes are recognised](https://github.com/milnus/Magphi/wiki/How-it-works#how-input-genomes-are-recognised)
+  * [Using complete genomes](https://github.com/milnus/Magphi/wiki/How-it-works#using-complete-genomes)
+  * [Rough guide on speed](https://github.com/milnus/Magphi/wiki/How-it-works#Rough-guide-on-speed)
 
 <!--- Set up FAQ --->
 * [**FAQ**](https://github.com/milnus/Magphi/wiki/FAQ)  

@@ -22,19 +22,19 @@ Names of seed seqeunces are used to merege these into pairs. This process is don
 
 The best best way of naming seeds is to choose a name and then appending ```_1``` and ```_2``` for each of the two seed sequences. This should result in a pool of unique seed seqeunces that should not collide and cause problems during the pairing process. It is however a good idea to quickly check the ```seed_pairing.tsv``` following runs with multiple seeds not used previously.
 
-### How input genomes are recognised
-**Fasta files**  
+## How input genomes are recognised
+### Fasta files  
 Fasta files are recognised by having a ```>``` followed by at least one additional character in the first line. Files are also checked for empty lines in the middle of the fasta file, as this is not allowed in fasta files.   
 
-**GFF files**  
+### GFF files
 This format is checked for the presence of ```##gff-version 3``` as the first line and ```##FASTA``` to seperate lines of annotations from the genome.
 
 Disagree with how files are recognised? Have I violated or overlooked a format feature of use? Please let me know, I am happy to learn!
 
-### USING COMPLETE GENOMES
+## Using complete genomes
 As Fasta and GFF formats do not have a robust way of indicating whether a genome is circularised or not, Magphi handles all genomes or stretches of genomes as being linear. This may cause issues when dealing with things around the origin of replication.
 
-### Rough guide on speed
+## Rough guide on speed
 Here is a very rough guide on how low Mapghi takes to complete a search.  
 
 349 genomes in Gff format, 1 seed set completed in:  
