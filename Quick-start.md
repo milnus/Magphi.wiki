@@ -8,10 +8,15 @@ This is a guide writen to the new user or everyday running of Magphi.
 ### Pip install
 Make sure you have the right versions of Samtools and Bedtools installed
 
-``` # Comming soon ```
+``` pip install Magphi```
 
-### OTHERS?
-
+### Setting up conda environment using Conda 
+Solution until conda recipie has been created  
+```$ conda create -n Magphi -c bioconda samtools=1.13 blast bedtools python=3.9```  
+```$ conda activate Magphi```  
+```$ pip install Magphi```  
+To test the insatllation of dependencies run:  
+```$ Magphi --check```
 
 ## Constructing seed seqeunce file
 Seed sequences are what define a region in which the user is interested. These seqeunces can be core genes, or known stretches of DNA that surround a specific region in genomes. It is recommended that seed seqeunces are no less than 100 bp, as BLAST does not work well for smaller pieces of DNA.

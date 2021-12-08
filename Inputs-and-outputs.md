@@ -88,14 +88,7 @@ B. Fasta outputs (```-b``` for 4B)
 C. Fasta and annotation outputs (```-b``` for 4C)
 
 
-## Previous evidence levels
-0. No primers hit
-1. One primer hit
-2. Multiple primer hits - W. no solution – no overlaps
-3. Multiple primers hits – W. no solution – multiple overlaps
-4. Multiple contig end reached by primers
-5. Multiple primer hits – W. resolution to narrow to two
-6. Two primers hit on separate contigs
-7. Only two primers hit, on same contig – not merged
-8. Two primers merged
-9. Two primers merged w. annotations between
+## Exit statuses
+1. Problem with input file
+2. Problem with input to command line
+3. Problem with dependency
