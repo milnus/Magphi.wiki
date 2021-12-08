@@ -4,11 +4,11 @@ Magphi will try to extract regions of interest given a set of genomes either wit
 
 1. First step is pairing seed sequences given as input to identify pairs that should be used to define regions of interest.
 
-2. Next step for Magphi is to use BLAST[ref] to identify the locations of the seed seqeunce pairs within a given genome(s). subseqeuntly bedtools is used to try and
+2. Next step for Magphi is to use [BLAST](doi.org/10.1016/S0022-2836(05)80360-2) to identify the locations of the seed seqeunce pairs within a given genome(s). subseqeuntly bedtools is used to try and
 merge locations of seed seqeunces based on a set maximum distance provided by the user (default 50 kb). If merger of seed seqeunce locations is possible, this new region will be used to extract the resulting sequence and possibly annotation file.
 
 3. Resulting fasta and GFF files will be divided between folders in the output directory, with one folder per input seed seqeunce pair.
-Other outputs include tables summarising number of genomic locations found for a seed seqeunce pair, distance between connected seed seqeunces, number of annotations between connected seed sequences, how seed sequences were paired, and evidence levels ([INSERT REFERENCE TO INPUT OUTPUTS***])
+Other outputs include tables summarising number of genomic locations found for a seed seqeunce pair, distance between connected seed seqeunces, number of annotations between connected seed sequences, how seed sequences were paired, and [evidence levels](https://github.com/milnus/Magphi/wiki/Inputs-and-outputs#evidence-levels).
 
 ## Handling contig breaks
 In the event of seed seqeunces being placed on seperate contigs, Magphi will attempt to 'connect' seed seqeunces by allowing connections between seed sequenes and a contig break, with a max distance equal to the max distance given by the user (default: 50). If connections can be successfully identified, with only one contig break to seed sequence connection per seed seqeunce output file(s) can be obtained using ```-b```, and their evidence level will be increased. Output files given using ```-b``` can be useful but should always be inspected or analysed with a critical mind to determine if the correct hit has been obtained.

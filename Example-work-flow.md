@@ -1,1 +1,0 @@
-# Construct a dataset of gff files that extract a region with and without annotations in a complete strach and across a contig break, one should not be able to extract anything. - this can come from from functional tests as well.

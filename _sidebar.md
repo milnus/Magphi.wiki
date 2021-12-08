@@ -41,4 +41,4 @@
 <!--- Set up FAQ --->
 * [**FAQ**](https://github.com/milnus/Magphi/wiki/FAQ)  
   * [When to better use Seqkit](https://github.com/milnus/Magphi/wiki/FAQ#when-to-use-seqkit)
-  * Using complete genomes?
+  
