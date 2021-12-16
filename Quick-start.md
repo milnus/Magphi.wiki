@@ -99,5 +99,5 @@ Depending on the evidence level some changes can be made to imporive a Magphi ru
 
 ## Post processing
 depending on the analsyis multiple post processing steps can be conducted.
-The ```.csv``` files produced by Magphi can be loaded into [Phandango](https://jameshadfield.github.io/phandango/#/) [doi.org/10.1093/bioinformatics/btx610] and illustrated against a phylogeny for quick and easy visual inspection.
+The ```.csv``` files produced by Magphi can be loaded into [Phandango](doi.org/10.1093/bioinformatics/btx610) and illustrated against a phylogeny for quick and easy visual inspection.
 GFF output files can along with their matching fasta file be used as input into [Clinker](https://github.com/gamcil/clinker) for visual inspection of gene annotations. CD-hit can also be used to cluster output fasta files to identify regions with similar nucleotide identity and length using ```cd-hit-est```. The above points are just examples and many other methods can be used depending on your research question.

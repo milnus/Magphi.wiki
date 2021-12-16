@@ -12,7 +12,7 @@
   * [Post-processing](https://github.com/milnus/Magphi/wiki/Quick-start#post-processing)
 
 <!--- Set up Example workflow --->
-* [**Example work flow**](https://github.com/milnus/Magphi/wiki/Example-work-flow)  
+* [**Toy exmaple**](https://github.com/milnus/Magphi/wiki/Toy_example)  
 
 <!--- Set up Inputs and outputs --->  
 * [**Input and outputs**](https://github.com/milnus/Magphi/wiki/Inputs-and-outputs) 
