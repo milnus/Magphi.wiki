@@ -33,11 +33,3 @@ Disagree with how files are recognised? Have I violated or overlooked a format f
 
 ## Using complete genomes
 As Fasta and GFF formats do not have a robust way of indicating whether a genome is circularised or not, Magphi handles all genomes or stretches of genomes as being linear. This may cause issues when dealing with things around the origin of replication.
-
-## Rough guide on speed
-Here is a very rough guide on how low Mapghi takes to complete a search.  
-
-349 genomes in Gff format, 1 seed set completed in:  
- ```~ 2 min 50 sec with 8 cpus```  
- ```~ 2 min 20 sec with 10 cpus```  
- ```~ 2 min 0 sec with 12 cpus```
