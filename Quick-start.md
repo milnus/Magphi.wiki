@@ -74,13 +74,13 @@ Additional outputs related to extracted fasta sequences and gff annotations can 
 1. Multiple seed sequences hit with no overlap
 2. Multiple seed sequences hit with multiple connections
 3. Seed(s) deleted due to overlap or placed at end of contig and seeds are excluded  
-4.
+4.  
    A. Two Seed sequences hit on seperate contigs - No connection
  
    B. Two Seed sequences hit on seperate contigs - with connection no annotations
  
    C. Two Seed sequences hit on seperate contigs - with connection and annotations
-5.
+5.  
    A. Two seed sequences hit on same contig - not connected
  
    B. Two seed sequences hit on same contig - connected no annotations
