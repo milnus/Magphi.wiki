@@ -6,7 +6,7 @@ This is a guide written to the new user or everyday running of Magphi.
 ``` conda install -c bioconda magphi ```
  
 ### Pip install
-Make sure you have the right versions of Samtools and Bedtools installed
+Make sure you have the right versions of Samtools and Bedtools installed  
 ``` pip install Magphi```
 
 ### Dependencies
