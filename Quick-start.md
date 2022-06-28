@@ -73,19 +73,19 @@ Additional outputs related to extracted fasta sequences and gff annotations can 
 0. One or no seed sequence hit the genome
 1. Multiple seed sequences hit with no overlap
 2. Multiple seed sequences hit with multiple connections
-3. Seed(s) deleted due to overlap or placed at end of contig and seeds are excluded
+3. Seed(s) deleted due to overlap or placed at end of contig and seeds are excluded  
 4.
-  A. Two Seed sequences hit on seperate contigs - No connection
+   A. Two Seed sequences hit on seperate contigs - No connection
  
-  B. Two Seed sequences hit on seperate contigs - with connection no annotations
+   B. Two Seed sequences hit on seperate contigs - with connection no annotations
  
-  C.Two Seed sequences hit on seperate contigs - with connection and annotations
+   C. Two Seed sequences hit on seperate contigs - with connection and annotations
 5.
-  A. Two seed sequences hit on same contig - not connected
+   A. Two seed sequences hit on same contig - not connected
  
-  B. Two seed sequences hit on same contig - connected no annotations
+   B. Two seed sequences hit on same contig - connected no annotations
  
-  C. Two seed sequences hit on same contig - connected with annotations
+   C. Two seed sequences hit on same contig - connected with annotations
  
 ## Improvements
 Depending on the evidence level some changes can be made to improve a Magphi run. Below are some points to consider:
