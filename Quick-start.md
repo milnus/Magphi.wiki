@@ -3,7 +3,7 @@ This is a guide written to the new user or everyday running of Magphi.
  
 ## Installation
 ### Conda installation
-``` # Coming soon ```
+``` conda install -c bioconda magphi ```
  
 ### Pip install
 Make sure you have the right versions of Samtools and Bedtools installed
