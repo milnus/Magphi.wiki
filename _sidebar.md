@@ -5,6 +5,7 @@
 <!--- Set up Quick start --->
 * [**Quick start**](https://github.com/milnus/Magphi/wiki/Quick-start)
   * [Installation](https://github.com/milnus/Magphi/wiki/Quick-start#installation)
+  * [Dependencies](https://github.com/milnus/Magphi/wiki/Quick-start#dependencies)
   * [Constructing seed sequences](https://github.com/milnus/Magphi/wiki/Quick-start#constructing-seed-seqeunce-file)
   * [Genomes](https://github.com/milnus/Magphi/wiki/Quick-start#genomes)
   * [Results](https://github.com/milnus/Magphi/wiki/Quick-start#results)

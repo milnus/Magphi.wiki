@@ -17,6 +17,15 @@ Solution until conda recipe has been created
 ```$ pip install Magphi```  
 To test the installation of dependencies run:  
 ```$ Magphi --check```
+
+### Dependencies
+* [Python](https://www.python.org/)>=3.9  
+* [Blast+](https://www.ncbi.nlm.nih.gov/books/NBK279690/)  
+* [Samtools](http://www.htslib.org/)  
+* [Bedtools](https://bedtools.readthedocs.io/en/latest/)  
+* [Biopython](https://biopython.org/)  
+* [Pybedtools](https://daler.github.io/pybedtools/)  
+
  
 ## Constructing seed sequence file
 Seed sequences are what define a region in which the user is interested. These sequences can be core genes, or known stretches of DNA that surround a specific region in genomes. It is recommended that seed sequences are no less than 100 bp, as BLAST does not work well for smaller pieces of DNA.
