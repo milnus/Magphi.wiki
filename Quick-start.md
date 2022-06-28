@@ -7,16 +7,7 @@ This is a guide written to the new user or everyday running of Magphi.
  
 ### Pip install
 Make sure you have the right versions of Samtools and Bedtools installed
- 
 ``` pip install Magphi```
- 
-### Setting up conda environment using Conda
-Solution until conda recipe has been created  
-```$ conda create -n Magphi -c bioconda samtools=1.13 blast bedtools python=3.9```  
-```$ conda activate Magphi```  
-```$ pip install Magphi```  
-To test the installation of dependencies run:  
-```$ Magphi --check```
 
 ### Dependencies
 * [Python](https://www.python.org/)>=3.9  
