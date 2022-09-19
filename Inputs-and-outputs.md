@@ -62,11 +62,11 @@ The number of annotated features extracted from a GFF file, if any can be found 
 ## Evidence levels
 ```master_seed_evidence.csv``` - Overview of how each seed sequence pair was found to map, merge, and extract for a specific genome. This is easily the most useful output for evaluating seed sequence quality, and large scale impression of output quality.
  
-0. One or no seed sequence hit the genome
-1. Multiple seed sequences hit with no overlap
-2. 'Multiple 'seed sequences hit with multiple connections
-3. Seed(s) deleted due to overlap or placed at end of contig and seeds are excluded
-4.
+0. One or no seed sequence hit the genome  
+1. Multiple seed sequences hit with no overlap  
+2. 'Multiple 'seed sequences hit with multiple connections  
+3. Seed(s) deleted due to overlap or placed at end of contig and seeds are excluded  
+4.  
   A. Two Seed sequences hit on seperate contigs - No connection
  
   B. Two Seed sequences hit on seperate contigs - with connection no annotations
