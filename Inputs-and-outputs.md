@@ -71,7 +71,7 @@ The number of annotated features extracted from a GFF file, if any can be found 
  
   B. Two Seed sequences hit on seperate contigs - with connection no annotations
  
-  C.Two Seed sequences hit on seperate contigs - with connection and annotations
+  C.Two Seed sequences hit on seperate contigs - with connection and annotations  
 5.  
   A. Two seed sequences hit on same contig - not connected  
  
