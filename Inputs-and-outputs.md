@@ -67,17 +67,17 @@ The number of annotated features extracted from a GFF file, if any can be found 
 2. 'Multiple 'seed sequences hit with multiple connections  
 3. Seed(s) deleted due to overlap or placed at end of contig and seeds are excluded  
 4.  
-  A. Two Seed sequences hit on seperate contigs - No connection
+ - A. Two Seed sequences hit on seperate contigs - No connection
  
-  B. Two Seed sequences hit on seperate contigs - with connection no annotations
+ - B. Two Seed sequences hit on seperate contigs - with connection no annotations
  
-  C.Two Seed sequences hit on seperate contigs - with connection and annotations  
+ - C.Two Seed sequences hit on seperate contigs - with connection and annotations  
 5.  
-  A. Two seed sequences hit on same contig - not connected  
+ - A. Two seed sequences hit on same contig - not connected  
  
-  B. Two seed sequences hit on same contig - connected no annotations
+ - B. Two seed sequences hit on same contig - connected no annotations
  
-  C. Two seed sequences hit on same contig - connected with annotations
+ - C. Two seed sequences hit on same contig - connected with annotations
  
 ### Expected fasta and Gff outputs: 
 ```-n``` will result in no outputs 
