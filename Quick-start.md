@@ -19,10 +19,10 @@ Make sure you have the right versions of Samtools and Bedtools installed
 
  
 ## Constructing seed sequence file
-Seed sequences are what define a region in which the user is interested. These sequences can be core genes, or known stretches of DNA that surround a specific region in genomes. It is recommended that seed sequences are no less than 100 bp, as BLAST does not work well for smaller pieces of DNA.
+Seed sequences are what define a region in which the user is interested. These sequences can be core genes, or known stretches of DNA that surround a specific region in genomes. From Magphi v2.0.0 seed sequences can also be amino acid sequences (using ```-p```), allowing for search across more diverse genomes using tblastn. It is recommended that seed sequences are no less than 100 bp (~30 amino acid residues), as BLAST does not work well for smaller query sequences.
  
 ### Rules to follow for seed sequences
-* Seed sequences should be no less than 100 bp
+* Seed sequences should be no less than 100 bp (~30 amino acid residues)
 * Names should be unique for each pair of seed sequences
 * Each name of a seed sequence in a pair should be appended with a unique tag (i.e. ```_1``` or ```_2```) to make them unique within the pair.
 * If a seed sequences is used twice it should be duplicated in the fasta file and given two unique names
@@ -66,6 +66,7 @@ Additional outputs related to extracted fasta sequences and gff annotations can 
 * Default parameters (no ```-b``` or ```-n``` arguments to Magphi), Fasta outputs can be expected for evidence levels 5B and 5C. A Gff output can be expected with evidence level 5C.
 * When ```-b``` is given to Magphi, Fasta outputs can be expected for evidence levels mentioned above, and 4B and 4C. Gff outputs can be expected for 4C as well.
 * No output is expected when ```-n``` is given as a parameter.
+* As a default output fasta and Gff files are oriented so that the first seed in a pair (see ```seed_pairing.tsv``` file) is at the beginning of the sequence on the positive strand
  
 ```-n``` and ```-b``` are mutually exclusive as they both alter the expected output and therefore Magphi does not allow both to be given in a single command.
  

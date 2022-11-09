@@ -29,6 +29,7 @@
     * [inter_seed_distance.csv](https://github.com/milnus/Magphi/wiki/Inputs-and-outputs#inter_seed_distancecsv-)
     * [Annotations_num_matrix.csv](https://github.com/milnus/Magphi/wiki/Inputs-and-outputs#annotation_num_matrixcsv)
     * [Evidence levels](https://github.com/milnus/Magphi/wiki/Inputs-and-outputs#evidence-levels)
+    * [Fasta and Gff files](https://github.com/milnus/Magphi/wiki/Inputs-and-outputs#Fasta-and-Gff-files)
     * [Exit statuses](https://github.com/milnus/Magphi/wiki/Inputs-and-outputs#exit-statuses)
 
 <!--- Set up How it works --->

@@ -19,7 +19,7 @@ TCAGTACGCTAGAAGTACGTCTGATGCATGTAGATCGACTGATGTGTC
 ```
  
 ## Seed sequences
-Seed sequences should be stretched of nucleotides (A, T, C or G) given in a multi-fasta file. Each fasta entry should have a unique name, but should allow Magphi to identify intended mate sequences for pairs. The easiest way to ensure this is to name each seed sequence pair and append the individuals in the pair with either ```_1``` or ```_2```. Magphi will check if the given number of seed sequences is an equal number, meaning each seed sequence has a mate to form a pair with. This dictates that a sequence used in multiple seed sequence pairs has to be be duplicated and named appropriately (i.e. ```>phageA_2``` and ```>spec_phage1``` in example below). Magphi will exit with an error if seed sequence pairing is unsuccessful and guide you to problematic names. 
+Seed sequences should be stretched of nucleotides (A, T, C or G) or amino acids given in a multi-fasta file. Each fasta entry should have a unique name, but should allow Magphi to identify intended mate sequences for pairs. The easiest way to ensure this is to name each seed sequence pair and append the individuals in the pair with either ```_1``` or ```_2```. Magphi will check if the given number of seed sequences is an equal number, meaning each seed sequence has a mate to form a pair with. This dictates that a sequence used in multiple seed sequence pairs has to be be duplicated and named appropriately (i.e. ```>phageA_2``` and ```>spec_phage1``` in example below). Magphi will exit with an error if seed sequence pairing is unsuccessful and guide you to problematic names. 
 Example:
 ```
 >phageA_1
@@ -38,11 +38,15 @@ When working with draft genomes, decreasing the maximum distance to improve evid
  
 ## Include seeds
 ```-ip``` can be used to include the sequence to which seed sequences are aligned. This is useful for some types of analysis, as it allows the researcher to have a common reference point across extractions.
+
+## Protein seed flag
+```-p``` can be given to alter the blast method used by Magphi. The default in ```blastn```, but ```-p``` wil change it to ```tblastn```. ```tblastn``` will also be used if the input seeds given does not live up to nucleotide expectations (only being A, T, G, and C). If Magphi change from ```blastn``` to ```tblastn``` without being given the ```-p``` flag, a warning will be thrown, but the program will not stop.
  
 ## Output altering flags
 Mapghi will by default only output fasta and Gff files for complete stretches of sequence and annotations. This means that seed sequences connecting to contig breaks will not result in any fasta of Gff file outputs.
 * -b can be used to output fasta and Gff files for seed sequences connecting to contig breaks. 
-* -n Can be used to avoid any fasta of Gff files being outputted from any type of evidence level. This can be used for structural analysis where placement or content between seed sequences is important, or for screening of large datasets where output files take up too much memory.
+* -n can be used to avoid any fasta of Gff files being outputted from any type of evidence level. This can be used for structural analysis where placement or content between seed sequences is important, or for screening of large datasets where output files take up too much memory.
+* -S use this flag to stop the process of orienting output fasta and Gff files to have the first seed in a pair as the beginning of the sequence on the positive strand.
  
 # Outputs
  
@@ -87,6 +91,8 @@ A. No outputs
 B. Fasta outputs (```-b``` for 4B) 
 C. Fasta and annotation outputs (```-b``` for 4C)
  
+ ## Fasta and Gff files
+ From Magphi v2.0.0 as a default output fasta and Gff files are oriented to have the first seed in a pair, in the beginning of the output file on the positive strand. This is done to make it easier to take the output fastas straight from Magphi and align them, without having to reverse, complement, or reverse-complement before aligning.  
  
 ## Exit statuses
 1. Problem with input file

@@ -1,6 +1,6 @@
 # Toy example
 In the folder [Toy_example](https://github.com/milnus/Magphi/tree/main/Toy_example) you will find two folders. One contains three genomes from _Streptococcus pyogenes_, two of them are complete genomes and the third is a draft genome with multiple contigs. The fourth file contains seed sequences on either side of known prophage insertion sites designated as per [_McShan et al. 2019_](https://pubmed.ncbi.nlm.nih.gov/26866212/). These four files can be used for a test run of Magphi using a command line the following: 
-``` $ Magphi -s Input_data/Seed_seqeunces.fasta -g Input_data/H293_genome.gff Input_data/5448_genome.gff Input_data/draft_genome.gff -md 40000 -o test_output ```
+``` $ Magphi -s Input_data/Seed_seqeunces.fasta -g Input_data/H293_genome.gff Input_data/5448_genome.gff Input_data/draft_genome.gff -S -md 40000 -o test_output ```
  
 The above line will run Mapghi with an intentionally low ```max distance``` and illustrate how Magphis evidence level can be used to get a grasp of what underlies the output. 
 

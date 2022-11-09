@@ -4,8 +4,7 @@ Magphi will try to extract regions of interest given a set of genomes either wit
  
 1. First step is pairing seed sequences given as input to identify pairs that should be used to define regions of interest.
  
-2. Next step for Magphi is to use [BLAST](doi.org/10.1016/S0022-2836(05)80360-2) to identify the locations of the seed sequence pairs within a given genome(s). subsequently bedtools is used to try and
-merge locations of seed sequences based on a set maximum distance provided by the user (default 50 kb). If merger of seed sequence locations is possible, this new region will be used to extract the resulting sequence and possibly annotation file.
+2. Next step for Magphi is to use [BLAST](doi.org/10.1016/S0022-2836(05)80360-2) to identify the locations of the seed sequence pairs within a given genome(s). Magphi by default try to use ```blastn``` but will use ```tblastn``` if input seeds contain characters not being A, T, G, and C, or if given the ```-p``` flag. After determining the location of seeds, bedtools is used to try merge locations of seed sequences based on a set maximum distance provided by the user (default 50 kb). If merger of seed sequence locations is possible, this new region will be used to extract the resulting sequence and possibly annotation file.
  
 3. Resulting fasta and GFF files will be divided between folders in the output directory, with one folder per input seed sequence pair.
 Other outputs include tables summarising number of genomic locations found for a seed sequence pair, distance between connected seed sequences, number of annotations between connected seed sequences, how seed sequences were paired, and [evidence levels](https://github.com/milnus/Magphi/wiki/Inputs-and-outputs#evidence-levels).
