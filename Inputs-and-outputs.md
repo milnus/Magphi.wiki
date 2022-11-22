@@ -46,7 +46,7 @@ When working with draft genomes, decreasing the maximum distance to improve evid
 Mapghi will by default only output fasta and Gff files for complete stretches of sequence and annotations. This means that seed sequences connecting to contig breaks will not result in any fasta of Gff file outputs.
 * -b can be used to output fasta and Gff files for seed sequences connecting to contig breaks. 
 * -n can be used to avoid any fasta of Gff files being outputted from any type of evidence level. This can be used for structural analysis where placement or content between seed sequences is important, or for screening of large datasets where output files take up too much memory.
-* -S use this flag to stop the process of orienting output fasta and Gff files to have the first seed in a pair as the beginning of the sequence on the positive strand.
+* -S use this flag to stop the process of orienting output fasta and Gff files to have the first seed in a pair as the beginning of the sequence.
  
 # Outputs
  
